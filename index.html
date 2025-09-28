@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Clock</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="dClock">
+    <span id="hours" class="green">00</span> :
+    <span id="minutes">00</span> :
+    <span id="seconds">00</span>
+    <span id="am_Pm"></span>
+  </div>
+
+  <div class="select">
+    <p>Select your clock style</p>
+    <div class="change">
+      <button onclick="setFormat('12')">12H</button>
+      <button onclick="setFormat('24')">24H</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
